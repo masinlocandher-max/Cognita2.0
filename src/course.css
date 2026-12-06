@@ -28,3 +28,38 @@ button:disabled { opacity:.55; cursor:not-allowed; }
 .course-material :focus-visible,.course-syllabus :focus-visible,.course-actions :focus-visible { outline:3px solid #2563eb; outline-offset:3px; }
 @media(max-width:640px) { .course-syllabus .course-grid {grid-template-columns:1fr} .course-check {padding:.75rem} .course-actions button {min-height:44px} }
 @media print { .site-header,.site-footer,.course-actions {display:none} .course-syllabus article {break-inside:avoid} .course-syllabus .course-process {background:#fff;color:#000;border:1px solid} .course-process p {color:#000} }
+
+/* Self-paced course marketing. Other classroom pages keep their existing layout. */
+.cognita-offer{max-width:1280px;padding:clamp(1rem,3.8vw,3.75rem);background:#f9f7f2}
+.offer-hero{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);align-items:center;gap:clamp(1.6rem,4vw,4.75rem);background:radial-gradient(ellipse at 98% 0,#254767 0,transparent 55%),#0b1f3b;color:#fff;padding:clamp(1.45rem,5vw,5rem);border-radius:1.3rem}
+.cognita-offer .offer-hero h1{font-weight:400;font-size:clamp(2.65rem,5.2vw,5.2rem);line-height:1.02;letter-spacing:-.055em;color:#fbf6e9;max-width:13ch;margin:.6rem 0 1.25rem}
+.offer-hero .offer-kicker{letter-spacing:.16em;font-size:.72rem;font-weight:750;color:#eed3a8}
+.offer-hero .offer-deck{font-size:clamp(1rem,1.6vw,1.25rem);line-height:1.55;color:#e4edf7}
+.offer-hero .offer-status{font-size:.84rem;color:#dae6f3;margin-bottom:0}
+.offer-hero .course-actions a{min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+.site-shell .offer-hero .offer-primary{background:#efcf9f;color:#142439;border:1px solid #efcf9f}
+.site-shell .offer-hero .offer-secondary{background:transparent;color:#fff;border:1px solid #94a9c0}
+.site-shell .offer-hero .offer-primary:hover{background:#ffe4bf;color:#142439}.site-shell .offer-hero .offer-secondary:hover{background:#254767;color:#fff}
+.offer-hero :focus-visible{outline-color:#f4d8af}
+.offer-case{align-self:center;margin:0;min-width:0;border:1px solid #7990aa;background:rgba(230,237,245,.10);border-radius:1rem;padding:clamp(1rem,2.7vw,2rem)}
+.offer-case figcaption span,.offer-case b{display:block;font-size:.68rem;font-weight:750;letter-spacing:.12em}
+.offer-case figcaption span{color:#eed3a8}
+.offer-case figcaption strong{display:block;font:1.55rem/1.23 Georgia,serif;color:#fff;margin:.45rem 0}
+.offer-case figcaption small,.offer-case .offer-case-note{color:#dbe8f4;font-size:.8rem}
+.offer-case .offer-before,.offer-case .offer-after{padding:.8rem .95rem;margin-top:.8rem;border-radius:.65rem}
+.offer-before{color:#2f3945;background:#e9edf1}.offer-after{color:#132c37;background:#f6e8d3}
+.offer-case .offer-before p,.offer-case .offer-after p{color:inherit;margin:.35rem 0 0;line-height:1.5}
+.offer-case .offer-case-note{margin:.8rem 0 0;line-height:1.5}
+.offer-stats{margin:1.1rem 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #d6d1c6;border-radius:.85rem;background:#fff}
+.offer-stats div{padding:clamp(.8rem,2vw,1.6rem);text-align:center}.offer-stats div+div{border-left:1px solid #d6d1c6}
+.offer-stats dt{font:clamp(1.7rem,3.15vw,2.6rem)/1 Georgia,serif;color:#0b1f3b}.offer-stats dd{margin:.35rem 0 0;font-size:.85rem;color:#40516a}
+.offer-section{padding:clamp(2rem,5vw,4.5rem) 0 0}.offer-section h2{font:clamp(1.9rem,3.6vw,3.35rem)/1.08 Georgia,serif;letter-spacing:-.035em;margin:.45rem 0 .85rem;color:#10294b}
+.offer-outcomes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin-top:1.25rem}
+.offer-outcomes article h3{font:1.33rem/1.2 Georgia,serif;margin:.55rem 0}.offer-outcomes article p{margin:0}
+.offer-section .section-label{color:#714e1b}
+.offer-syllabus{margin-top:1.3rem;border-top:1px solid #c3c6cd;border-bottom:1px solid #c3c6cd;padding:.7rem 0}
+.offer-syllabus summary{font-weight:700;padding:.6rem 0;cursor:pointer}.offer-next{border-bottom:1px solid #c3c6cd;padding-bottom:1rem}
+@media(max-width:740px){.offer-hero,.offer-outcomes{grid-template-columns:1fr}.offer-hero{gap:1.35rem}.offer-stats{grid-template-columns:repeat(2,1fr)}.offer-stats div:nth-child(3){border-left:0}.offer-stats div:nth-child(n+3){border-top:1px solid #d6d1c6}}
+@media(max-width:400px){.offer-hero .course-actions a{width:100%}}
+
+.site-shell .cognita-header-wordmark{gap:.52rem;align-items:baseline;color:#0b1f3b;text-decoration:none;min-height:44px;align-content:center;flex-wrap:wrap}.cognita-header-wordmark span{font:700 clamp(1.48rem,3.4vw,2rem)/1 Georgia,serif;letter-spacing:-.048em}.cognita-header-wordmark small{font-size:.62rem;letter-spacing:.17em;font-weight:800;color:#674b26}.classroom-start-early{margin:-.45rem 0 1rem}.site-shell .classroom-start-early .button{background:#e1bf8d;color:#0b1f3b;border-color:#e1bf8d}

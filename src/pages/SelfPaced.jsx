@@ -3,19 +3,57 @@ import summary from '../data/self-paced-summary.json'
 import '../course.css'
 
 export default function SelfPaced() {
-  return <div className="course-syllabus">
-    <p className="section-label">SELF-PACED · {summary.id}</p>
-    <h1>Make AI useful in the work you do.</h1>
-    <p>{summary.title} develops the judgment to frame a task, protect information, improve a draft, verify its claims, and produce work you can explain.</p>
-    <p><strong>Curriculum prepared for pilot review.</strong> Online enrollment, the CEE, payments, and certificates are not yet available.</p>
-    <div className="course-actions"><Link className="button" to="/how-it-works">Understand your starting point</Link><a className="button button--ghost" href="/resources/cognita-self-paced-syllabus.md" download>Download syllabus</a></div>
-    <div className="course-process"><h2>Your schedule. Evidence of your progress.</h2><p>16 short lessons · 7 portfolio outputs · 1 final project · approximately {summary.hours} hours of study and practice.</p><p>Read. Try. Check. Build. Explain. Revise. Demonstrate.</p><p>The estimate excludes review waiting time and extra revisions. Work in short sessions across four to six weeks, or adjust the pace to your availability.</p></div>
-    <h2>Eight units. One practical evidence portfolio.</h2>
-    <div className="course-grid">{summary.units.map((unit,i)=><article key={unit.id}><span>UNIT {String(i+1).padStart(2,'0')}</span><h3>{unit.title}</h3><p>{unit.competency}</p><p><strong>You produce:</strong> {unit.output}</p><small>Estimated effort: {unit.minutes} minutes</small></article>)}</div>
-    <div className="course-actions"><Link className="button" to="/classroom">Try the sample classroom</Link></div><h2>Learning that fits a phone.</h2><p>Text-based lessons, worked examples, downloadable worksheets, and synthetic case files keep bandwidth low. Use English, Filipino, or Taglish when your reasoning is clear. No camera or paid AI subscription is prescribed. An approved AI tool is needed to demonstrate actual tool use; offline draft critique supports preparation.</p>
-    <h2>Passing a quiz is a starting point.</h2><p>Practice checks give immediate explanations. Unit evidence requires review against four criteria. Feedback identifies the gap and the next attempt. Final verification requires reviewed outputs, a project, and a defense of your decisions.</p>
-    <h2>Start at the right level.</h2><p>The journey begins with an application and approval to take the Cognita Entrance Examination (CEE). Your placement informs eligible programs before payment, confirmed enrollment, and student account activation. This syllabus describes one pathway; it does not replace the CEE or automatically enroll you.</p>
-    <div className="course-actions"><Link className="button" to="/cee">How the CEE works</Link><Link className="button button--ghost" to="/programs">Compare learning modes</Link></div>
-    <p>Private, non-degree professional training. Pricing, access duration, support terms, and intake dates must be confirmed before payment. No employment or income guarantee.</p>
+  return <div className="course-syllabus cognita-offer">
+    <section className="offer-hero" aria-labelledby="offer-title">
+      <div>
+        <p className="offer-kicker">APPLIED AI FOR EVERYDAY WORK / SELF-PACED</p>
+        <h1 id="offer-title">Use AI at work. Know what to trust.</h1>
+        <p className="offer-deck">Learn to turn a rough AI draft into work you can verify, explain, and confidently put your name on.</p>
+        <div className="course-actions">
+          <Link className="button offer-primary" to="/classroom/lesson">Try a free lesson</Link>
+          <a className="button offer-secondary" href="#what-you-build">See what you’ll build</a>
+        </div>
+        <p className="offer-status">The sample is open. Enrollment and payment are not yet open.</p>
+      </div>
+      <figure className="offer-case">
+        <figcaption><span>THE WORK</span><strong>Can you send this customer reply?</strong><small>Illustrative practice example</small></figcaption>
+        <div className="offer-before"><b>AI DRAFT</b><p>“₱60 each, with free delivery tomorrow.”</p></div>
+        <div className="offer-after"><b>CHECKED AGAINST THE SOURCE</b><p>“₱80 po each. Message us to check stock for Saturday pickup.”</p></div>
+        <p className="offer-case-note">The price changed. The unsupported promise came out.</p>
+      </figure>
+    </section>
+    <dl className="offer-stats" aria-label="Course at a glance">
+      <div><dt>16</dt><dd>short lessons</dd></div>
+      <div><dt>7</dt><dd>portfolio outputs</dd></div>
+      <div><dt>1</dt><dd>final project</dd></div>
+      <div><dt>4–6</dt><dd>weeks, at your pace</dd></div>
+    </dl>
+    <section className="offer-section" id="what-you-build" aria-labelledby="build-title">
+      <p className="section-label">WHAT YOU’LL BUILD</p>
+      <h2 id="build-title">Leave with work you can explain.</h2>
+      <p>For professionals, freelancers, and small-business owners who need AI to help with real work, without handing it their judgment or private information.</p>
+      <div className="offer-outcomes">
+        <article><span>01 / BEFORE YOU DRAFT</span><h3>A safer brief</h3><p>Define the task, choose what’s safe to share, and tell the tool what not to invent.</p></article>
+        <article><span>02 / BEFORE YOU SEND</span><h3>A checked draft</h3><p>Verify important facts and adapt a message for two channels without changing its meaning.</p></article>
+        <article><span>03 / BEFORE YOU REPEAT</span><h3>A workflow you can defend</h3><p>Build a repeatable workflow for one task and show where a person still needs to decide.</p></article>
+      </div>
+    </section>
+    <section className="offer-section" aria-labelledby="pace-title">
+      <p className="section-label">HOW IT WORKS</p>
+      <h2 id="pace-title">Read. Try. Check. Build.</h2>
+      <p>Set aside about {summary.hours} hours across four to six weeks, excluding review wait and extra revisions. Lessons are text-first and phone-friendly. Use English, Filipino, or Taglish when it helps you explain your work.</p>
+      <p>The free sample lets you try the format. The planned course adds worksheets, practice checks, portfolio work, and a capstone. Finishing a quiz is not the same as demonstrating competence.</p>
+      <details className="offer-syllabus"><summary>See the eight units</summary>
+        <div className="course-grid">{summary.units.map((unit, i) => <article key={unit.id}><span>UNIT {String(i+1).padStart(2,'0')}</span><h3>{unit.title}</h3><p><strong>You produce:</strong> {unit.output}</p></article>)}</div>
+        <div className="course-actions"><a className="button button--ghost" href="/resources/cognita-self-paced-syllabus.md" download>Download syllabus</a></div>
+      </details>
+    </section>
+    <section className="offer-section offer-next" aria-labelledby="next-title">
+      <p className="section-label">NEXT STEP</p>
+      <h2 id="next-title">Try the work before you decide.</h2>
+      <p>When admissions open, you’ll apply first. Approved applicants take the Cognita Entrance Examination (CEE). Placement determines eligible programs before you review access terms, price, and payment.</p>
+      <div className="course-actions"><Link className="button" to="/classroom/lesson">Try a free lesson</Link><Link className="button button--ghost" to="/cee">See how admissions works</Link><Link className="button button--ghost" to="/contact">Ask about future intake</Link></div>
+      <p>Private, non-degree professional training. No payment is accepted through this preview.</p>
+    </section>
   </div>
 }
