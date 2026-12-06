@@ -22,7 +22,7 @@ export default function AppLayout() {
       <a className="renew-skip" href="#main-content">Skip to content</a>
       <header className="site-header">
         <div className="page-width header-inner">
-          <Link to="/" className="brand-link" onClick={close}><BrandMark compact /></Link>
+          <Link to="/" className="brand-link cognita-header-wordmark" onClick={close} aria-label="Cognita Institute home"><span>Cognita</span><small>INSTITUTE</small></Link>
           <button className="mobile-menu" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen((value) => !value)}>
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
