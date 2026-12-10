@@ -13,7 +13,7 @@ export default function SelfPaced() {
           <Link className="button offer-primary" to="/classroom/lesson">Try a free lesson</Link>
           <a className="button offer-secondary" href="#what-you-build">See what you’ll build</a>
         </div>
-        <p className="offer-status">The sample is open. Enrollment and payment are not yet open.</p>
+        <p className="offer-status">Try the sample without an account. Your practice stays in this browser. Enrollment and payment are not yet open.</p>
       </div>
       <figure className="offer-case">
         <figcaption><span>THE WORK</span><strong>Can you send this customer reply?</strong><small>Illustrative practice example</small></figcaption>
@@ -52,7 +52,7 @@ export default function SelfPaced() {
       <p className="section-label">NEXT STEP</p>
       <h2 id="next-title">Try the work before you decide.</h2>
       <p>When admissions open, you’ll apply first. Approved applicants take the Cognita Entrance Examination (CEE). Placement determines eligible programs before you review access terms, price, and payment.</p>
-      <div className="course-actions"><Link className="button" to="/classroom/lesson">Try a free lesson</Link><Link className="button button--ghost" to="/cee">See how admissions works</Link><Link className="button button--ghost" to="/contact">Ask about future intake</Link></div>
+      <div className="course-actions"><Link className="button" to="/classroom/lesson">Try a free lesson</Link><Link className="button button--ghost" to="/cee">See how admissions works</Link><Link className="button button--ghost" to="/contact?topic=self-paced">Ask about future intake</Link></div>
       <p>Private, non-degree professional training. No payment is accepted through this preview.</p>
     </section>
   </div>
