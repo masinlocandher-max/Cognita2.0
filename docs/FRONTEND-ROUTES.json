@@ -252,6 +252,6 @@
     "/institutional-status"
   ],
   "renderedPatterns": 250,
-  "checkedLinks": 121,
+  "checkedLinks": 122,
   "note": "Server render and link coverage only. Not browser interaction or visual testing."
 }
